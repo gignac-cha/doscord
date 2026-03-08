@@ -1,0 +1,7 @@
+https://d2iys90teb1md1.cloudfront.net/top-nodes.txt
+https://doscord.pages.dev/top-nodes.txt
+https://storage.googleapis.com/doscord/top-nodes.txt
+https://cdn.jsdelivr.net/gh/gignac-cha/doscord@main/resources/top-nodes.txt
+https://gignac-cha.github.io/doscord/top-nodes.txt
+https://pub-26af3d10ed204ea1a7f3f222ad0a4dcf.r2.dev/top-nodes.txt
+https://raw.githubusercontent.com/gignac-cha/doscord/main/resources/top-nodes.txt
